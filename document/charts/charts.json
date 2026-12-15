@@ -2,10 +2,10 @@
  {
   "chart": "energy-bills-deciles.svg",
   "post": "budget-2026-energy-bills.md",
-  "app_v2_main": "85571f7a3",
+  "app_v2_main": "43ce3b813",
   "block": 0,
   "title": "Average change in household net income by income decile, 2026-27",
-  "post_sha256": "08d97fbe57e8d7ac",
+  "post_sha256": "76d423f9250f2ed4",
   "dashboard_checks": [
    {
     "series": "payment",
@@ -26,10 +26,10 @@
  {
   "chart": "fuel-duty-deciles.svg",
   "post": "fuel-duty-cut-extension.md",
-  "app_v2_main": "85571f7a3",
+  "app_v2_main": "43ce3b813",
   "block": 2,
   "title": "Average gain by income decile",
-  "post_sha256": "ccc7ddd081d8175e",
+  "post_sha256": "88f5a085a5ead0c7",
   "dashboard_checks": [
    {
     "series": "y2026",
@@ -50,28 +50,28 @@
  {
   "chart": "pension-tax-allowance-income-tax.svg",
   "post": "pension-tax-allowance.md",
-  "app_v2_main": "85571f7a3",
+  "app_v2_main": "43ce3b813",
   "block": 1,
   "title": "Income tax for a single pensioner, 2027-28",
-  "post_sha256": "87d63b808fc82081",
+  "post_sha256": "dce0a2e2eaf6684a",
   "dashboard_checks": []
  },
  {
   "chart": "carers-allowance-by-pay.svg",
   "post": "carers-allowance-taper.md",
-  "app_v2_main": "85571f7a3",
+  "app_v2_main": "43ce3b813",
   "block": 0,
   "title": "Carer's Allowance by gross weekly pay, 2031-32",
-  "post_sha256": "fe9e66d17d86b482",
+  "post_sha256": "0600bf32b60ef106",
   "dashboard_checks": []
  },
  {
   "chart": "property-income-deciles.svg",
   "post": "uk-autumn-budget-2026-property-income-tax.md",
-  "app_v2_main": "85571f7a3",
+  "app_v2_main": "43ce3b813",
   "block": 0,
   "title": "Average change in household net income by income decile",
-  "post_sha256": "36525e4368a49cee",
+  "post_sha256": "bfdec73a3d2de934",
   "dashboard_checks": [
    {
     "series": "y2027",
@@ -92,10 +92,10 @@
  {
   "chart": "trading-allowance-receipts.svg",
   "post": "uk-autumn-budget-2026-trading-allowance.md",
-  "app_v2_main": "85571f7a3",
+  "app_v2_main": "43ce3b813",
   "block": 0,
   "title": "Trading allowance: the income tax reduction depends on expenses",
-  "post_sha256": "bef16a328e7ec9d6",
+  "post_sha256": "4f2bb8a5bd57dd7d",
   "dashboard_checks": []
  }
 ]
