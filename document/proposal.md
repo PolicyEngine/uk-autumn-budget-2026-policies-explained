@@ -50,9 +50,9 @@ Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget
 | 12 of the 20 on our pre-Budget list, among them the Warm Home Discount top-up | Not in the Budget | — |
 :::
 
-In our combined run at revision 17, the seven measures then in the dashboard cost £3,110 million in 2026-27 and £615 million in 2027-28, and raise £210 million in 2028-29, when the property income rise outweighs the two tax cuts still in force.
+For the seven measures in revision 17 of our dashboard, we estimate a combined cost of £3,110 million in 2026-27 and £615 million in 2027-28, and £210 million of extra revenue in 2028-29, when the property income rise outweighs the two tax cuts still in force.
 
-Our dashboard now also includes capping single bus fares at £2 in England outside London during 2027, so its combined results cover eight measures. Our estimates in this briefing cover the other seven.
+Our dashboard now covers eight measures, including the government's £2 cap on single bus fares in England outside London in 2027. The dashboard figures in this briefing cover the other seven.
 
 ## How to read this
 
@@ -178,7 +178,7 @@ Table 6.1's total also includes the measure's other lines in the OBR's table: PS
 
 Table 6.1's total also includes the measure's other line in the OBR's table: Scottish BGA (current).
 
-[Why ours differs]{.why} The measure's total in the OBR's table is £38 million in 2030-31 and £79 million in 2031-32, before the Treasury rounds it to the nearest £5 million. It includes £5 million and £10 million of extra block grant for Scotland, which runs its own carer benefit, and has no line for income tax. Its Carer's Allowance and Universal Credit spending, the Welfare inside cap line, is £33 million and £69 million. Ours, £24 million and £48 million, is net of the income tax on the higher allowance (£15 million and £32 million); before that tax, ours is about £39 million and £79 million, a sixth more than the official Welfare inside cap line.
+[Why ours differs]{.why} The measure's total in the OBR's table is £38 million in 2030-31 and £79 million in 2031-32, before the Treasury rounds it to the nearest £5 million. It includes £5 million and £10 million of extra block grant for Scotland, which runs its own carer benefit, and has no line for income tax. Its Carer's Allowance and Universal Credit spending, the Welfare inside cap line, is £33 million and £69 million. Ours, £24 million and £48 million, is net of the income tax on the higher allowance (£15 million and £32 million); before that tax, ours is about £39 million and £79 million, roughly a sixth more than the official Welfare inside cap line.
 :::
 
 ::: {.card}
@@ -341,7 +341,7 @@ Key figures:
 ![Annual income tax reduction from the trading allowance by side-business receipts, for a £30,000 employee in 2027-28](charts/trading-allowance-receipts.svg){.chart}\
 :::
 
-## In the Budget, not in our dashboard
+## Other Budget measures
 
 ::: {.card}
 ### Triple lock: a new rule from April 2030
@@ -350,10 +350,10 @@ Key figures:
 
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
-| **What changes** | The government keeps the triple lock until April 2029. From April 2030 it plans to raise the State Pension by the higher of inflation and 2.5%, or by more to hold its April 2029 value relative to earnings. |
+| **What changes** | The government plans to keep the triple lock up to and including April 2029. From April 2030 it plans to raise the State Pension each year by the higher of inflation and 2.5%, or by more to hold its April 2029 value relative to earnings. |
 | **Who it affects** | Pensioners, over the long run. The OBR forecasts the same State Pension costs under both rules, because the government would raise the pension 2.5% under either in 2030-31 and 2031-32. |
-| **Official costing** | Not in the OBR's table of policy decisions or in Table 6.1. The Department for Work and Pensions estimates that the government would spend £15 billion less on the State Pension in Great Britain in 2039-40 and £50 billion less in 2049-50, in cash terms, before any effect on tax or debt interest. |
-| **Our estimate** | Not in the Budget dashboard, whose years end in 2031-32. In our post we estimate the saving in 2039-40 in two scenarios, neither a forecast, from the Budget's inputs. On the OBR's central path, the government spends £0.5 billion less on the State Pension in the UK. If the pension would otherwise rise 0.6 percentage points a year faster than earnings under the triple lock, as the OBR assumes in its long-term projections, the government spends £10.9 billion less. For Great Britain, the area DWP covers, we estimate £0.5 billion and £10.6 billion. We have withdrawn the average across 50,000 simulated paths we first published, because its model failed a test we set before the Budget. |
+| **Official costing** | Not in the OBR's table of policy decisions or in Table 6.1. The Department for Work and Pensions estimates that the government would spend £15 billion less on the State Pension in Great Britain in 2039-40 and £50 billion less in 2049-50. DWP gives both in cash terms, before any effect on tax or debt interest. |
+| **Our estimate** | Not in the Budget dashboard, whose years end in 2031-32. In our post, we use the Budget's inputs to estimate two scenarios for 2039-40, neither a forecast. On the OBR's central path, we estimate the government would spend £0.5 billion less on the State Pension in the UK. If the pension would otherwise rise 0.6 percentage points a year faster than earnings under the triple lock, as the OBR assumes in its long-term projections, we estimate £10.9 billion less. For Great Britain, the area DWP covers, we estimate £0.5 billion and £10.6 billion. We withdrew the average we first published, across 50,000 simulated paths of prices and earnings, because the model behind those paths failed a test we set before the Budget. |
 | **Read more** | [The adjusted Triple Lock in the Autumn Budget 2026](https://www.policyengine.org/uk/research/uk-triple-lock-budget-2026) |
 :::
 
@@ -421,7 +421,7 @@ Official costings, £ million: each measure's total in the OBR's detailed foreca
 | Distributions (49) | Fewer ways for shareholders to take profits out of a company as capital gains where dividend tax fits better, from April 2028 | 0 | 0 | +55 | +802 | +775 | +785 |
 :::
 
-Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, which rounds the same totals to the nearest £5 million. This briefing gives our own estimate for none of them, and our dashboard now includes the bus fare cap.
+Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, which rounds the same totals to the nearest £5 million. We model none of them here, though our dashboard now includes the bus fare cap.
 
 ### Spending on services and compensation
 
@@ -467,7 +467,7 @@ The numbers give each measure's place on our list of 27 October, the day before 
 
 ## Sources and method
 
-- Budget 2026 document: [gov.uk/government/publications/budget-2026-document](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html). Table 6.1 of policy decisions and the policy costings: [supporting documents for Budget 2026](https://www.gov.uk/government/publications/supporting-documents-for-budget-2026). The OBR's [October 2026 Economic and fiscal outlook](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/) and its detailed forecast table 1.1, policy.xlsx (sha256 cdcc2a06), the source of every official figure in the costing tables apart from the Table 6.1 totals we give for context. The triple lock estimates are the Department for Work and Pensions' [State Pension uprating analysis](https://www.gov.uk/government/publications/state-pension-uprating-analysis-2026/state-pension-uprating); other official figures in the text come from the Budget documents, among them Table 6.2 for the Your First Home loans, and the OBR's outlook. Fuel duty's path before the Budget, 3p back on 1 January 2027 and 2p more on 1 March, comes from [SI 2026/164](https://www.legislation.gov.uk/uksi/2026/164) and the amending [SI 2026/555](https://www.legislation.gov.uk/uksi/2026/555/made), and HMRC's [Amended Fuel Duty rates: 2026 to 2027](https://www.gov.uk/government/publications/amended-fuel-duty-rates-for-2026-to-2027/amended-fuel-duty-rates-2026-to-2027). Pension Tax Allowance: the Treasury's [explainer](https://www.gov.uk/government/publications/pension-tax-allowance-explainer/pension-tax-allowance-explainer).
+- Budget 2026 document: [gov.uk/government/publications/budget-2026-document](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html). Table 6.1 of policy decisions and the policy costings: [supporting documents for Budget 2026](https://www.gov.uk/government/publications/supporting-documents-for-budget-2026). The OBR's [October 2026 Economic and fiscal outlook](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/) and its detailed forecast table 1.1, policy.xlsx (sha256 cdcc2a06), the source of every official figure in the costing tables apart from the Table 6.1 totals we give for context. The Department for Work and Pensions' [State Pension uprating analysis](https://www.gov.uk/government/publications/state-pension-uprating-analysis-2026/state-pension-uprating) gives the official triple lock estimates; other official figures in the text come from the Budget documents, among them Table 6.2 for the Your First Home loans, and the OBR's outlook. Fuel duty's path before the Budget, 3p back on 1 January 2027 and 2p more on 1 March, comes from [SI 2026/164](https://www.legislation.gov.uk/uksi/2026/164) and the amending [SI 2026/555](https://www.legislation.gov.uk/uksi/2026/555/made), and HMRC's [Amended Fuel Duty rates: 2026 to 2027](https://www.gov.uk/government/publications/amended-fuel-duty-rates-for-2026-to-2027/amended-fuel-duty-rates-2026-to-2027). Pension Tax Allowance: the Treasury's [explainer](https://www.gov.uk/government/publications/pension-tax-allowance-explainer/pension-tax-allowance-explainer).
 - PolicyEngine estimates: revision 17 of the Autumn Budget dashboard ([its publication manifest](https://www.policyengine.org/uk/autumn-budget-2026/data/manifest.json)), on the policyengine Python package 6.11.1 with PolicyEngine UK 2.151.0 and Microcosm UK 2024-25 data (release a6299504), which we calibrated before the Budget and grow with the OBR's October 2026 forecast. The combined figure is one simulation of the seven measures together. Other PolicyEngine figures in the text quote the dashboard's notes and our posts.
 - The explainer pages quote each post's key points from policyengine.org (policyengine-app-v2 at 43ce3b813) and include one of its charts, using the post's own chart data.
 - The reasons each estimate differs from the official costing come from the dashboard's notes on its comparison with the official costings, from the OBR's October 2026 Economic and fiscal outlook and from the Budget documents. The notes compare our figures with Table 6.1's totals and include some estimates from our model that the dashboard doesn't publish.
