@@ -1,6 +1,6 @@
 ---
 kind: proposal
-status: "v3 (2026-10-29): with a cover, for webinar registrants"
+status: "v4 (2026-12): corrected, for webinar registrants"
 title: "Autumn Budget 2026: the policies explained"
 pe-doc:
   source_notes: true
@@ -15,7 +15,7 @@ pe-doc:
 
 **What each measure does, what it costs, and how our estimates compare**
 
-A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026
+A PolicyEngine briefing on the Budget of 28 October 2026 · December 2026
 
 ::: {.cover-links}
 [Explore every measure in our Budget dashboard]{.label}\
@@ -43,14 +43,16 @@ A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026
 | Property income tax | Rates up 2 points from April 2027 | In the dashboard |
 | Savings income tax | Rates up 2 points from April 2027 | No national estimate |
 | Trading allowance | Raised it from £1,000 to £3,000 from April 2027, not on our list | In the dashboard |
-| Triple lock | Changed it from April 2030 | Separate post, pre-Budget scenarios |
+| Triple lock | Changed it from April 2030 | Separate post, two scenarios |
 | National Living Wage | £13.21 an hour from 1 April 2027 | Not in our model |
 | Bank surcharge | 3% to 6% for 15 months, not 8% | Not in our model |
 | Seven smaller measures | Student loans, Universal Credit, mileage and more | Not in our model |
 | 12 of the 20 on our pre-Budget list, among them the Warm Home Discount top-up | Not in the Budget | — |
 :::
 
-In our combined run, the seven measures in the dashboard cost {{peabs:combined--f91fe847275730cb:2026}} million in 2026-27 and {{peabs:combined--f91fe847275730cb:2027}} million in 2027-28, and raise {{peabs:combined--f91fe847275730cb:2028}} million in 2028-29, when the property income rise outweighs the two tax cuts still in force.{{signoff:combined--f91fe847275730cb}}
+In our combined run at revision 17, the seven measures then in the dashboard cost {{peabs:combined--f91fe847275730cb:2026}} million in 2026-27 and {{peabs:combined--f91fe847275730cb:2027}} million in 2027-28, and raise {{peabs:combined--f91fe847275730cb:2028}} million in 2028-29, when the property income rise outweighs the two tax cuts still in force.{{signoff:combined--f91fe847275730cb}}
+
+Our dashboard now also includes capping single bus fares at £2 in England outside London during 2027, so its combined results cover eight measures. Our estimates in this briefing cover the other seven.
 
 ## How to read this
 
@@ -205,7 +207,7 @@ The official costing includes some savers moving their savings into ISAs and oth
 
 ## Our explainers
 
-We have published six explainers, which together cover the seven measures in our dashboard: one covers both energy measures. Each of the next six pages quotes an explainer's key points from policyengine.org and includes one of its charts, using the post's own chart data. The three income decile charts show the dashboard's results. Words in square brackets replace a reference to another part of the post.
+We have published six explainers, which together cover the seven measures we estimate here: one covers both energy measures. Each of the next six pages quotes an explainer's key points from policyengine.org and includes one of its charts, using the post's own chart data. The three income decile charts show the dashboard's results. Words in square brackets replace a reference to another part of the post.
 
 ::: {.explainer}
 ### [Analysis of the Autumn Budget 2026 energy bill measures](https://www.policyengine.org/uk/research/budget-2026-energy-bills)
@@ -266,10 +268,10 @@ This post covers the Household Energy Payment and the three more months of zero 
 
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
-| **What changes** | The triple lock continues through April 2029. From April 2030 the State Pension rises each year by the highest of 2.5%, inflation, or whatever rise keeps its value relative to earnings where it stands in April 2029. |
-| **Who it affects** | Pensioners, over the long run. The OBR finds it does not affect State Pension costs over its forecast, because 2.5% applies under both rules in 2030-31 and 2031-32. |
-| **Official costing** | Not in the OBR's table of policy decisions or in Table 6.1. The Department for Work and Pensions estimates it cuts State Pension spending in Great Britain by £15 billion in 2039-40 and £50 billion in 2049-50, in cash terms, before any effect on tax or debt interest. |
-| **Our estimate** | Not in the Budget dashboard, whose years end in 2031-32. Our post reports two pre-Budget scenarios for 2039-40, neither a forecast: a UK saving of £0.9 billion on the OBR's March 2026 central path, and £10.3 billion if the triple lock instead raises the pension 0.6 percentage points a year faster than earnings, as the OBR assumes in its long-term projections. For Great Britain, the area DWP covers, the two are £0.8 billion and £10.0 billion. We have withdrawn the average across 50,000 simulated paths we first published, because its model failed a test we set before the Budget. |
+| **What changes** | The government keeps the triple lock until April 2029. From April 2030 it plans to raise the State Pension by the higher of inflation and 2.5%, or by more to hold its April 2029 value relative to earnings. |
+| **Who it affects** | Pensioners, over the long run. The OBR forecasts the same State Pension costs under both rules, because the government would raise the pension 2.5% under either in 2030-31 and 2031-32. |
+| **Official costing** | Not in the OBR's table of policy decisions or in Table 6.1. The Department for Work and Pensions estimates that the government would spend £15 billion less on the State Pension in Great Britain in 2039-40 and £50 billion less in 2049-50, in cash terms, before any effect on tax or debt interest. |
+| **Our estimate** | Not in the Budget dashboard, whose years end in 2031-32. In our post we estimate the saving in 2039-40 in two scenarios, neither a forecast, from the Budget's inputs. On the OBR's central path, the government spends £0.5 billion less on the State Pension in the UK. If the pension would otherwise rise 0.6 percentage points a year faster than earnings under the triple lock, as the OBR assumes in its long-term projections, the government spends £10.9 billion less. For Great Britain, the area DWP covers, we estimate £0.5 billion and £10.6 billion. We have withdrawn the average across 50,000 simulated paths we first published, because its model failed a test we set before the Budget. |
 | **Read more** | [The adjusted Triple Lock in the Autumn Budget 2026](https://www.policyengine.org/uk/research/uk-triple-lock-budget-2026) |
 :::
 
@@ -335,7 +337,7 @@ Official costings, £ million: each measure's total in the OBR's detailed foreca
 | Distributions (49) | Fewer ways for shareholders to take profits out of a company as capital gains where dividend tax fits better, from April 2028 | {{obr:49:2026}} | {{obr:49:2027}} | {{obr:49:2028}} | {{obr:49:2029}} | {{obr:49:2030}} | {{obr:49:2031}} |
 :::
 
-Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, which rounds the same totals to the nearest £5 million. We model none of them.
+Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, which rounds the same totals to the nearest £5 million. This briefing gives our own estimate for none of them, and our dashboard now includes the bus fare cap.
 
 ### Spending on services and compensation
 
@@ -378,7 +380,6 @@ The numbers give each measure's place on our list of 27 October, the day before 
 - Our fuel duty cut leaves out road fuel gases (LPG and natural gas), which the government's costing includes.
 - Our Pension Tax Allowance leaves out some people who reach State Pension age during the tax year.
 - We project household electricity spending with general inflation, not retail energy prices.
-- PolicyEngine UK, our open-source model, doesn't include the measures our dashboard models, so its users can't run them.
 
 ## Sources and method
 

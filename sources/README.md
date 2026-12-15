@@ -1,6 +1,6 @@
 # Sources
 
-We saved here everything the briefing's figures and claims rest on: the artifacts on 30 October 2026, the rest on 28 October. The digest is the first 16 hex characters of each file's sha256.
+We saved here everything the briefing's figures and claims rest on: the artifacts on 30 October 2026, the posts and their titles on 15 December, and the rest on 28 October. The digest is the first 16 hex characters of each file's sha256.
 
 | File | What it is | Where it came from | sha256 |
 |:--|:--|:--|:--|
@@ -14,16 +14,16 @@ We saved here everything the briefing's figures and claims rest on: the artifact
 | `whats-improving-note.md` | The "What we're improving" section, which the briefing quotes word for word | The Budget coordinator's note | `bbf13048d3b848cc` |
 | `pr1466-state.json` | The savings explainer's PR state when we built: open, so the PDF doesn't link it | [policyengine-app-v2#1466](https://github.com/PolicyEngine/policyengine-app-v2/pull/1466) | `8f558929c85345c8` |
 | `posts/*.md` | The live explainers the cards cite and link | policyengine-app-v2 `main` at the commit in `posts/APP_V2_MAIN_SHA` | see below |
-| `posts/meta.json` | Each post's title and description, which the article page shows above the post; the key points check counts them as page text | `app/src/data/posts/posts.json` in policyengine-app-v2 at the same commit (blob `93845310`), only the fields the page shows as text | `1ec57ecdc9dcf72b` |
+| `posts/meta.json` | Each post's title and description, which the article page shows above the post; the key points check counts them as page text | `app/src/data/posts/posts.json` in policyengine-app-v2 at the same commit (blob `6ad97c48`), only the fields the page shows as text | `b50ce3cb2f6a163e` |
 
 | Post | sha256 |
 |:--|:--|
-| `budget-2026-energy-bills.md` | `08d97fbe57e8d7ac` |
-| `carers-allowance-taper.md` | `fe9e66d17d86b482` |
-| `fuel-duty-cut-extension.md` | `ccc7ddd081d8175e` |
-| `pension-tax-allowance.md` | `87d63b808fc82081` |
-| `uk-autumn-budget-2026-property-income-tax.md` | `36525e4368a49cee` |
-| `uk-autumn-budget-2026-trading-allowance.md` | `bef16a328e7ec9d6` |
-| `uk-triple-lock-budget-2026.md` | `901ee28ee7a12ec7` |
+| `budget-2026-energy-bills.md` | `76d423f9250f2ed4` |
+| `carers-allowance-taper.md` | `0600bf32b60ef106` |
+| `fuel-duty-cut-extension.md` | `88f5a085a5ead0c7` |
+| `pension-tax-allowance.md` | `dce0a2e2eaf6684a` |
+| `uk-autumn-budget-2026-property-income-tax.md` | `bfdec73a3d2de934` |
+| `uk-autumn-budget-2026-trading-allowance.md` | `4f2bb8a5bd57dd7d` |
+| `uk-triple-lock-budget-2026.md` | `62f455669af6cab9` |
 
 `artifacts-rev17/` holds the dashboard's artifacts at revision 17: a folder for each of the seven measures and one for the combined run, each with its CSVs and receipt. We copied them on 30 October from our last build's download, because the dashboard no longer serves them: all eight returned 404 that day, at revision 60. `scripts/build_figures.py` checks each receipt against the digest in `manifest-rev17.json` and each file against its receipt. `scripts/fetch_artifacts.py` downloads the artifacts of the live revision for `scripts/build.sh --latest`.
