@@ -28,7 +28,7 @@ A PolicyEngine briefing on the Budget of 28 October 2026 · December 2026
 [Funded by the Nuffield Foundation]{.funder}
 :::
 
-Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC).
+Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC). Our triple lock estimates come from our separate post, which we updated on 31 October.
 
 ## At a glance
 
@@ -43,7 +43,7 @@ Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget
 | Property income tax | Rates up 2 points from April 2027 | In the dashboard |
 | Savings income tax | Rates up 2 points from April 2027 | No national estimate |
 | Trading allowance | Raised it from £1,000 to £3,000 from April 2027, not on our list | In the dashboard |
-| Triple lock | Changed it from April 2030 | Separate post, two scenarios |
+| Triple lock | Plans to change it from April 2030 | Separate post, two scenarios |
 | National Living Wage | £13.21 an hour from 1 April 2027 | Not in our model |
 | Bank surcharge | 3% to 6% for 15 months, not 8% | Not in our model |
 | Seven smaller measures | Student loans, Universal Credit, mileage and more | Not in our model |
@@ -60,8 +60,8 @@ The day before the Budget, we listed the 20 measures we thought it most likely t
 
 - **What changes**, and when, from the Budget documents.
 - **Who it affects**, using the government's own reach figures where it gives them.
-- **The official costing**: the government's costing, which the Office for Budget Responsibility (OBR) certifies, from the OBR's [detailed forecast table 1.1](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). For each of the seven measures we cost, we compare with the line or lines of that table that match what we model, and give the total in the Treasury's Table 6.1, which rounds to the nearest £5 million and includes the measure's other lines, for context only. Fuel duty is the exception: its official figure is the government's estimate, which the OBR used but could not certify. For other measures we give the OBR's total for the measure. In every table a negative number is a cost to the public finances and a positive number raises money, in £ million.
-- **Our estimate**: from our dashboard for the seven measures we cost, and from our separate post for the triple lock, with the reasons it differs from the official costing.
+- **The official costing**: the government's costing, which the Office for Budget Responsibility (OBR) certifies, from the OBR's [detailed forecast table 1.1](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). For each of the seven measures we cost, we compare with the line or lines of that table that match what we model, and give the total in the Treasury's Table 6.1, where the Treasury rounds to the nearest £5 million and includes the measure's other lines, for context only. Fuel duty is the exception: its official figure is the government's estimate, which the OBR used but could not certify. For other measures we give the OBR's total for the measure. In every table a negative number is a cost to the public finances and a positive number raises money, in £ million.
+- **Our estimate**: from our dashboard for the seven measures we cost, with the reasons it differs from the official costing, and two scenarios from our separate post for the triple lock.
 - **How we model it**, if we do.
 
 After the cards for the seven measures we cost, a page for each of our six explainers gives its key points and one of its charts.
@@ -353,7 +353,7 @@ Key figures:
 | **What changes** | The government plans to keep the triple lock up to and including April 2029. From April 2030 it plans to raise the State Pension each year by the higher of inflation and 2.5%, or by more to hold its April 2029 value relative to earnings. |
 | **Who it affects** | Pensioners, over the long run. The OBR forecasts the same State Pension costs under both rules, because the government would raise the pension 2.5% under either in 2030-31 and 2031-32. |
 | **Official costing** | Not in the OBR's table of policy decisions or in Table 6.1. The Department for Work and Pensions estimates that the government would spend £15 billion less on the State Pension in Great Britain in 2039-40 and £50 billion less in 2049-50. DWP gives both in cash terms, before any effect on tax or debt interest. |
-| **Our estimate** | Not in the Budget dashboard, whose years end in 2031-32. In our post, we use the Budget's inputs to estimate two scenarios for 2039-40, neither a forecast. On the OBR's central path, we estimate the government would spend £0.5 billion less on the State Pension in the UK. If the pension would otherwise rise 0.6 percentage points a year faster than earnings under the triple lock, as the OBR assumes in its long-term projections, we estimate £10.9 billion less. For Great Britain, the area DWP covers, we estimate £0.5 billion and £10.6 billion. We withdrew the average we first published, across 50,000 simulated paths of prices and earnings, after those paths failed a test we set before the Budget. |
+| **Our estimate** | Not in the Budget dashboard, whose years end in 2031-32. In our post, we use the Budget's inputs to estimate two scenarios for 2039-40, neither a forecast. On the OBR's central path, we estimate the government would spend £0.5 billion less on the State Pension in the UK. If the pension would otherwise rise 0.6 percentage points a year faster than earnings under the triple lock, as the OBR assumes in its long-term projections, we estimate £10.9 billion less. For Great Britain, the area DWP covers, we estimate £0.5 billion and £10.6 billion. We withdrew the average we first published, across 50,000 simulated paths of prices and earnings, because the model behind those paths failed a test we set before the Budget. |
 | **Read more** | [The adjusted Triple Lock in the Autumn Budget 2026](https://www.policyengine.org/uk/research/uk-triple-lock-budget-2026) |
 :::
 
@@ -402,7 +402,7 @@ The Budget made these changes for households that the dashboard does not model.
 | Business Asset Disposal Relief (60) | Lifetime limit falls from £1 million to £500,000 from April 2027 | +3 | +60 | +178 | +253 | +279 | +303 |
 :::
 
-Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, which rounds the same totals to the nearest £5 million. We model none of them.
+Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, where the Treasury rounds the same totals to the nearest £5 million. We model none of them.
 
 ### Other measures that reach households
 
@@ -421,7 +421,7 @@ Official costings, £ million: each measure's total in the OBR's detailed foreca
 | Distributions (49) | Fewer ways for shareholders to take profits out of a company as capital gains where dividend tax fits better, from April 2028 | 0 | 0 | +55 | +802 | +775 | +785 |
 :::
 
-Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, which rounds the same totals to the nearest £5 million. We model none of them here, though our dashboard now includes the bus fare cap.
+Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, where the Treasury rounds the same totals to the nearest £5 million. We model none of them here, though our dashboard now includes the bus fare cap.
 
 ### Spending on services and compensation
 
@@ -433,7 +433,7 @@ Official costings, £ million: each measure's total in the OBR's detailed foreca
 | Social and affordable homes (35) | Funding for around 10,000 more social and affordable homes | 0 | −250 | −500 | −500 | −500 | 0 |
 :::
 
-Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, which rounds the same totals to the nearest £5 million. We model none of them.
+Official costings, £ million: each measure's total in the OBR's detailed forecast table 1.1. The number in brackets is its measure number there, the same as its row in the Treasury's Table 6.1, where the Treasury rounds the same totals to the nearest £5 million. We model none of them.
 
 ## On our list, not in the Budget
 
