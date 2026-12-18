@@ -120,7 +120,7 @@ Table 6.1's total also includes the measure's other line in the OBR's table: Oth
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
 | **What changes** | The 5p cut, which holds the main rate at 52.95p a litre, now runs to 1 July 2027 instead of ending in two steps in January and March 2027, and the RPI rise due in April 2027 moves to the same day. On 1 July 2027 rates rise by 5p and by RPI; from 1 April 2028 they rise by RPI each April. We had expected the freeze to run to March 2028. |
-| **Who it affects** | 35 million motorists and businesses across the UK, the Budget says. |
+| **Who it affects** | 35 million individual motorists, as well as businesses across the UK, the Budget says. |
 | **How we model it** | The main rate stays at 52.95p a litre to 30 June 2027 and returns to 60.59p from 1 July 2027. We weight each rate by the days it applies in each tax year and include the VAT on the lower pump price. Static: households buy the same fuel. |
 | **Read more** | [The fuel duty cut extension in the Autumn Budget 2026](https://www.policyengine.org/uk/research/fuel-duty-cut-extension) |
 
@@ -187,7 +187,7 @@ Table 6.1's total also includes the measure's other line in the OBR's table: Sco
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
 | **What changes** | From 6 April 2027, the income tax rates on property income rise a further 2 points, on top of Budget 2025's rise, to 24%, 44% and 49% in England, Wales and Northern Ireland. Finance cost relief for landlords still follows the property basic rate. Dividend rates, which our list expected to rise too, stay the same. |
-| **Who it affects** | Landlords and others with property income in England, Wales and Northern Ireland. |
+| **Who it affects** | Landlords and others with property income in England, Wales and Northern Ireland, and landlords in Scotland with finance costs, whose relief rises. |
 | **How we model it** | The three rates rise to 24%, 44% and 49% from 2027-28. Finance cost relief follows the property basic rate to 24%, for Scottish landlords too. We hold incomes fixed, with no behavioural response. |
 | **Read more** | [Autumn Budget 2026: higher tax on property income](https://www.policyengine.org/uk/research/uk-autumn-budget-2026-property-income-tax) |
 
@@ -291,6 +291,8 @@ Key figures for 2027-28:
 - The PTA falls by £1 for each £3 of income above £13,036 and reaches zero at £13,319.
 - In that withdrawal range, a taxpayer outside Scotland who claims no means-tested benefits has an effective marginal tax rate of 53.3%, against 20% without the PTA.
 - For a pensioner who claims means-tested benefits, those benefits fall as income tax falls, so net income rises by less than the PTA. A Pension Credit claimant aged 75 or over without Savings Credit can lose up to £180, because leaving Pension Credit ends the free TV licence.
+
+For a pensioner with only pension income, income tax starts at £13,038, so the 53.3% rate runs from £13,038 to £13,319. The Department for Work and Pensions counts pension income before income tax when it works out Universal Credit, so a couple on Universal Credit keeps the whole tax saving on pension income.
 
 ![Income tax for a single pensioner by total income in 2027-28, with and without the Pension Tax Allowance](charts/pension-tax-allowance-income-tax.svg){.chart}\
 :::
