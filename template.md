@@ -161,7 +161,7 @@ Our estimates differ from the official costings for four main reasons: timing (w
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
 | **What changes** | From 6 April 2027, the income tax rates on property income rise a further 2 points, on top of Budget 2025's rise, to 24%, 44% and 49% in England, Wales and Northern Ireland. Finance cost relief for landlords still follows the property basic rate. Dividend rates, which our list expected to rise too, stay the same. |
-| **Who it affects** | Landlords and others with property income in England, Wales and Northern Ireland, and landlords in Scotland with finance costs, whose relief rises. |
+| **Who it affects** | Landlords and others with property income in England, Wales and Northern Ireland, and residential landlords in Scotland, who can get more relief on eligible finance costs. |
 | **How we model it** | The three rates rise to 24%, 44% and 49% from 2027-28. Finance cost relief follows the property basic rate to 24%, for Scottish landlords too. We hold incomes fixed, with no behavioural response. |
 | **Read more** | [Autumn Budget 2026: higher tax on property income](https://www.policyengine.org/uk/research/uk-autumn-budget-2026-property-income-tax) |
 
@@ -230,7 +230,7 @@ This post covers the Household Energy Payment and the three more months of zero 
 
 {{keypoints:pension-tax-allowance}}
 
-For a pensioner with only pension income, income tax starts at £13,038, so the 53.3% rate runs from £13,038 to £13,319. The Department for Work and Pensions counts pension income before income tax when it works out Universal Credit, so a couple on Universal Credit keeps the whole tax saving on pension income.
+For a single pensioner outside Scotland with only pension income, income tax starts at £13,038, so the 53.3% rate runs from £13,038 to £13,319. The Department for Work and Pensions counts pension income before income tax when it works out Universal Credit, so the explainer's unmarried couple on Universal Credit keeps the full £93 tax saving.
 
 ![Income tax for a single pensioner by total income in 2027-28, with and without the Pension Tax Allowance](charts/pension-tax-allowance-income-tax.svg){.chart}\
 :::
