@@ -1,6 +1,6 @@
 ---
 kind: proposal
-status: "v4 (2026-12): the 29 October edition with an as-of line, for webinar registrants"
+status: "v4 (2026-12): corrected, with an as-of line, for webinar registrants"
 title: "Autumn Budget 2026: the policies explained"
 pe-doc:
   source_notes: true
@@ -28,7 +28,7 @@ A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026, cor
 [Funded by the Nuffield Foundation]{.funder}
 :::
 
-Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC). Figures as of 28 October 2026: our dashboard's from the policyengine Python package 6.11.1 (PolicyEngine UK 2.151.0, Microcosm UK data release a6299504), and our triple lock figures from our post that day, on policyengine 6.2.6 (PolicyEngine UK 2.125.1, Enhanced FRS 2024-25 from policyengine-uk-data 1.58.0).
+Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC). We give every figure as of 28 October 2026. Our dashboard and our six explainers used the policyengine Python package 6.11.1 with PolicyEngine UK 2.151.0, and the dashboard used Microcosm UK data release a6299504. Our triple lock figures come from our post that day, which used policyengine 6.2.6 with PolicyEngine UK 2.125.1 and the Enhanced FRS 2024-25 (policyengine-uk-data 1.58.0).
 
 ## At a glance
 
@@ -289,7 +289,7 @@ Key figures for 2027-28:
 - The full PTA is £94.
 - A pensioner with the standard Personal Allowance, income taxed at the 20% basic rate and total income up to £13,036 pays no income tax.
 - The PTA falls by £1 for each £3 of income above £13,036 and reaches zero at £13,319.
-- In that withdrawal range, a taxpayer outside Scotland has an effective marginal tax rate of 53.3%, against 20% without the PTA.
+- In that withdrawal range, a taxpayer outside Scotland who claims no means-tested benefits has an effective marginal tax rate of 53.3%, against 20% without the PTA.
 - For a pensioner who claims means-tested benefits, those benefits fall as income tax falls, so net income rises by less than the PTA. A Pension Credit claimant aged 75 or over without Savings Credit can lose up to £180, because leaving Pension Credit ends the free TV licence.
 
 ![Income tax for a single pensioner by total income in 2027-28, with and without the Pension Tax Allowance](charts/pension-tax-allowance-income-tax.svg){.chart}\
@@ -453,7 +453,7 @@ Official costings, £ million: each measure's total in the OBR's detailed foreca
 
 The numbers give each measure's place on our list of 27 October, the day before the Budget.
 
-## Limitations
+## Limitations as of 28 October 2026
 
 - The dashboard gives no poverty or people-affected figures.
 - Our national figures leave out the savings income tax rise, which the dashboard's household calculator includes.
@@ -468,6 +468,6 @@ The numbers give each measure's place on our list of 27 October, the day before 
 
 - Budget 2026 document: [gov.uk/government/publications/budget-2026-document](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html). Table 6.1 of policy decisions and the policy costings: [supporting documents for Budget 2026](https://www.gov.uk/government/publications/supporting-documents-for-budget-2026). The OBR's [October 2026 Economic and fiscal outlook](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/) and its detailed forecast table 1.1, policy.xlsx (sha256 cdcc2a06), the source of every official figure in the costing tables apart from the Table 6.1 totals we give for context. The triple lock estimates are the Department for Work and Pensions' [State Pension uprating analysis](https://www.gov.uk/government/publications/state-pension-uprating-analysis-2026/state-pension-uprating); other official figures in the text come from the Budget documents, among them Table 6.2 for the Your First Home loans, and the OBR's outlook. Fuel duty's path before the Budget, 3p back on 1 January 2027 and 2p more on 1 March, comes from [SI 2026/164](https://www.legislation.gov.uk/uksi/2026/164) and the amending [SI 2026/555](https://www.legislation.gov.uk/uksi/2026/555/made), and HMRC's [Amended Fuel Duty rates: 2026 to 2027](https://www.gov.uk/government/publications/amended-fuel-duty-rates-for-2026-to-2027/amended-fuel-duty-rates-2026-to-2027). Pension Tax Allowance: the Treasury's [explainer](https://www.gov.uk/government/publications/pension-tax-allowance-explainer/pension-tax-allowance-explainer).
 - PolicyEngine estimates: revision 17 of the Autumn Budget dashboard ([its publication manifest](https://www.policyengine.org/uk/autumn-budget-2026/data/manifest.json)), on the policyengine Python package 6.11.1 with PolicyEngine UK 2.151.0 and Microcosm UK 2024-25 data (release a6299504), which we calibrated before the Budget and grow with the OBR's October 2026 forecast. The combined figure is one simulation of the seven measures together. Other PolicyEngine figures in the text quote the dashboard's notes and our posts.
-- The explainer pages quote each post's key points from policyengine.org (policyengine-app-v2 at 85571f7a3) and include one of its charts, using the post's own chart data.
+- The explainer pages quote each post's key points from policyengine.org (policyengine-app-v2 at 85571f7a3, and at ef143ad92 for the Pension Tax Allowance, where we added the benefits condition to its 53.3% key point on 29 October) and include one of its charts, using the post's own chart data.
 - The reasons each estimate differs from the official costing come from the dashboard's notes on its comparison with the official costings, from the OBR's October 2026 Economic and fiscal outlook and from the Budget documents. The notes compare our figures with Table 6.1's totals and include some estimates from our model that the dashboard doesn't publish.
 - How we model each measure follows the dashboard's description of it, plus four details the description leaves out: households buy the same fuel, carers work the same hours, our electricity costing covers the cut's whole period, including the months already in force, and our energy payment figure leaves out the £100 million for councils. Our estimates are static and use survey data; the dashboard withholds any result that rests on fewer than three survey households.
