@@ -1,6 +1,6 @@
 ---
 kind: proposal
-status: "v3 (2026-10-29): with a cover, for webinar registrants"
+status: "v4 (2026-12): corrected, with an as-of line, for webinar registrants"
 title: "Autumn Budget 2026: the policies explained"
 pe-doc:
   source_notes: true
@@ -15,7 +15,7 @@ pe-doc:
 
 **What each measure does, what it costs, and how our estimates compare**
 
-A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026
+A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026, corrected December 2026
 
 ::: {.cover-links}
 [Explore every measure in our Budget dashboard]{.label}\
@@ -28,7 +28,7 @@ A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026
 [Funded by the Nuffield Foundation]{.funder}
 :::
 
-Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC).
+Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC). We give every figure as of 28 October 2026. Our dashboard and our six explainers used the policyengine Python package 6.11.1 with PolicyEngine UK 2.151.0, and the dashboard used Microcosm UK data release a6299504. Our triple lock figures come from our post that day, which used policyengine 6.2.6 with PolicyEngine UK 2.125.1 and the Enhanced FRS 2024-25 (policyengine-uk-data 1.58.0).
 
 ## At a glance
 
@@ -43,7 +43,7 @@ Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget
 | Property income tax | Rates up 2 points from April 2027 | In the dashboard |
 | Savings income tax | Rates up 2 points from April 2027 | No national estimate |
 | Trading allowance | Raised it from £1,000 to £3,000 from April 2027, not on our list | In the dashboard |
-| Triple lock | Changed it from April 2030 | Separate post, pre-Budget scenarios |
+| Triple lock | Plans to change it from April 2030 | Separate post, pre-Budget scenarios |
 | National Living Wage | £13.21 an hour from 1 April 2027 | Not in our model |
 | Bank surcharge | 3% to 6% for 15 months, not 8% | Not in our model |
 | Seven smaller measures | Student loans, Universal Credit, mileage and more | Not in our model |
@@ -58,8 +58,8 @@ The day before the Budget, we listed the 20 measures we thought it most likely t
 
 - **What changes**, and when, from the Budget documents.
 - **Who it affects**, using the government's own reach figures where it gives them.
-- **The official costing**: the government's costing, which the Office for Budget Responsibility (OBR) certifies, from the OBR's [detailed forecast table 1.1](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). For a measure in our dashboard we compare with the line or lines of that table that match what we model, and give the total in the Treasury's Table 6.1, which rounds to the nearest £5 million and includes the measure's other lines, for context only. Fuel duty is the exception: its official figure is the government's estimate, which the OBR used but could not certify. For other measures we give the OBR's total for the measure. In every table a negative number is a cost to the public finances and a positive number raises money, in £ million.
-- **Our estimate**, only where the dashboard publishes one, with the reasons it differs from the official costing.
+- **The official costing**: the government's costing, which the Office for Budget Responsibility (OBR) certifies, from the OBR's [detailed forecast table 1.1](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). For a measure in our dashboard we compare with the line or lines of that table that match what we model, and give the total in the Treasury's Table 6.1, which rounds to the nearest £5 million and includes the measure's other lines, for context only. Fuel duty is the exception: its official figure is the government's estimate, which the OBR used but could not certify. For other measures we give the measure's total in the OBR's table. In every table a negative number is a cost to the public finances and a positive number raises money, in £ million.
+- **Our estimate**: from our dashboard for the seven measures we cost, with the reasons it differs from the official costing, and two scenarios from our separate post for the triple lock.
 - **How we model it**, if we do.
 
 After the cards for the measures in our dashboard, a page for each of our six explainers gives its key points and one of its charts.
@@ -120,8 +120,8 @@ Table 6.1's total also includes the measure's other line in the OBR's table: Oth
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
 | **What changes** | The 5p cut, which holds the main rate at 52.95p a litre, now runs to 1 July 2027 instead of ending in two steps in January and March 2027, and the RPI rise due in April 2027 moves to the same day. On 1 July 2027 rates rise by 5p and by RPI; from 1 April 2028 they rise by RPI each April. We had expected the freeze to run to March 2028. |
-| **Who it affects** | 35 million motorists and businesses across the UK, the Budget says. |
-| **How we model it** | The main rate stays at 52.95p a litre to 30 June 2027 and returns to 60.59p from 1 July 2027. We weight rates by days into fiscal years and include the VAT on the lower pump price. Static: households buy the same fuel. |
+| **Who it affects** | 35 million individual motorists, as well as businesses across the UK, the Budget says. |
+| **How we model it** | The main rate stays at 52.95p a litre to 30 June 2027 and returns to 60.59p from 1 July 2027. We weight each rate by the days it applies in each tax year and include the VAT on the lower pump price. Static: households buy the same fuel. |
 | **Read more** | [The fuel duty cut extension in the Autumn Budget 2026](https://www.policyengine.org/uk/research/fuel-duty-cut-extension) |
 
 | £ million | 2026-27 | 2027-28 | 2028-29 | 2029-30 | 2030-31 | 2031-32 |
@@ -130,7 +130,7 @@ Table 6.1's total also includes the measure's other line in the OBR's table: Oth
 | Table 6.1 total | −575 | −780 | 0 | 0 | 0 | 0 |
 | PolicyEngine | −301 | −521 | 0 | 0 | 0 | 0 |
 
-[Why ours differs]{.why} The official figure is the government's estimate, which the OBR used but could not certify. Ours is £273 million lower in 2026-27 and £261 million lower in 2027-28. Most of the gap is coverage: we count only the petrol and diesel households buy, about £13 billion of the £24 billion of fuel duty the OBR forecasts for 2026-27, while the official costing also covers the fuel businesses buy. Scaling our fuel duty cost up to the OBR's fuel duty receipts gives about £450 million in 2026-27 and £760 million in 2027-28. VAT and behaviour narrow the gap: ours includes £50 million and £87 million of VAT on the lower pump price, which the official fuel duty figure leaves out, and the official costing's demand response makes its cost smaller. Our inference: the rest of the 2026-27 gap fits the official costing if it assumes the full 5p returns on 1 January 2027 (about £555 million on 45 billion litres), while the law brings back 3p then and 2p from 1 March (about £410 million).
+[Why ours differs]{.why} The official figure is the government's estimate, which the OBR used but could not certify. Ours is £273 million lower in 2026-27 and £261 million lower in 2027-28. Most of the gap is coverage: we count only the petrol and diesel households buy, about £13 billion of the £24 billion of fuel duty the OBR forecasts for 2026-27, while the official costing also covers the fuel businesses buy. Scaling our fuel duty cost up to the OBR's fuel duty receipts gives about £450 million in 2026-27 and £760 million in 2027-28. VAT and behaviour narrow the gap: ours includes £50 million and £87 million of VAT on the lower pump price, which the official fuel duty figure leaves out, and the official costing's demand response makes its cost smaller. We infer that the rest of the 2026-27 gap fits the official costing if it assumes the full 5p returns on 1 January 2027 (about £555 million on 45 billion litres), while the law brings back 3p then and 2p from 1 March (about £410 million).
 :::
 
 ::: {.card}
@@ -153,7 +153,7 @@ Table 6.1's total also includes the measure's other line in the OBR's table: Oth
 
 Table 6.1's total also includes the measure's other lines in the OBR's table: PSCE in RDEL, Scottish BGA (current) and Scottish self-financed expenditure.
 
-[Why ours differs]{.why} Our income tax cost is £42 million, £112 million and £193 million in 2027-28, 2028-29 and 2029-30. The official income tax line is £44 million, £83 million and £144 million, so ours is about 5% lower in 2027-28 and 35% and 34% higher in the next two years. The table shows our net cost, after Pension Credit, Housing Benefit and Council Tax Reduction take back part of the income tax cut; the measure's Welfare inside cap line in the OBR's table is zero. For 2028-29 and 2029-30 we set the allowance at £182 and £250 a year, from the October 2026 forecast of the State Pension. The official costing also has figures for 2030-31 and 2031-32. The Treasury's policy costing note gives no reason for these figures after the allowance ends; ours are zero.
+[Why ours differs]{.why} Our income tax cost is £42 million, £112 million and £193 million in 2027-28, 2028-29 and 2029-30. The official income tax line is £44 million, £83 million and £144 million, so ours falls about 5% short of it in 2027-28 and exceeds it by 35% and 34% in the next two years. The table shows our net cost, after Pension Credit, Housing Benefit and Council Tax Reduction take back part of the income tax cut; the measure's Welfare inside cap line in the OBR's table is zero. For 2028-29 and 2029-30 we set the allowance at £182 and £250 a year, from the October 2026 forecast of the State Pension. The official costing also has figures for 2030-31 and 2031-32. The Treasury's policy costing note gives no reason for these figures after the allowance ends; ours are zero.
 :::
 
 ::: {.card}
@@ -163,7 +163,7 @@ Table 6.1's total also includes the measure's other lines in the OBR's table: PS
 
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
-| **What changes** | Carers no longer lose all of Carer's Allowance when they earn more than the Weekly Earnings Limit. Above the limit, which equals 16 times the National Living Wage (16 × £13.21 = £211.36 a week at April 2027's rate), the allowance falls by £1 for each £1 of earnings, a 100% taper. It applies in England and Wales and starts during 2030-31, once a new IT system is in place. |
+| **What changes** | Carers no longer lose all of Carer's Allowance when they earn more than the Weekly Earnings Limit. Above the limit, 16 hours at the National Living Wage rounded up to the next pound (£212 a week at April 2027's rate of £13.21), the allowance falls by £1 for each £1 of earnings, a 100% taper. It applies in England and Wales and starts during 2030-31, once a new IT system is in place. |
 | **Who it affects** | Around 48,000 carers in England and Wales, the Budget says. |
 | **How we model it** | In England and Wales, carers whose weekly net earnings exceed the limit, which we take as 16 hours at the OBR's forecast of the National Living Wage for that April, rounding up to the pound (£228 a week in 2030-31 and £234 in 2031-32), keep the allowance less £1 for each £1 of earnings above the limit. We count half of 2030-31. Static: no change in how much carers work. One limitation: for a carer on Universal Credit, the model counts the extra allowance in full as unearned income but deducts none of the income tax on it from earnings, so such a carer can lose overall. |
 | **Read more** | [The Carer's Allowance earnings taper in the Autumn Budget 2026](https://www.policyengine.org/uk/research/carers-allowance-taper) |
@@ -176,7 +176,7 @@ Table 6.1's total also includes the measure's other lines in the OBR's table: PS
 
 Table 6.1's total also includes the measure's other line in the OBR's table: Scottish BGA (current).
 
-[Why ours differs]{.why} The measure's total in the OBR's table is £38 million in 2030-31 and £79 million in 2031-32, before the Treasury rounds it to the nearest £5 million. It includes £5 million and £10 million of extra block grant for Scotland, which runs its own carer benefit, and has no line for income tax. Its Carer's Allowance and Universal Credit spending, the Welfare inside cap line, is £33 million and £69 million. Ours, £24 million and £48 million, is net of the income tax on the higher allowance (£15 million and £32 million); before that tax, ours is about £39 million and £79 million, a sixth more than the official Welfare inside cap line.
+[Why ours differs]{.why} The measure's total in the OBR's table is £38 million in 2030-31 and £79 million in 2031-32, before the Treasury rounds it to the nearest £5 million. It includes £5 million and £10 million of extra block grant for Scotland, which runs its own carer benefit, and has no line for income tax. Its Carer's Allowance and Universal Credit spending, the Welfare inside cap line, is £33 million and £69 million. Ours, £24 million and £48 million, is net of the income tax on the higher allowance (£15 million and £32 million); before that tax, ours is about £39 million and £79 million, about a sixth more than the official Welfare inside cap line.
 :::
 
 ::: {.card}
@@ -187,7 +187,7 @@ Table 6.1's total also includes the measure's other line in the OBR's table: Sco
 |  |  |
 |:------------------|:--------------------------------------------------------------------------|
 | **What changes** | From 6 April 2027, the income tax rates on property income rise a further 2 points, on top of Budget 2025's rise, to 24%, 44% and 49% in England, Wales and Northern Ireland. Finance cost relief for landlords still follows the property basic rate. Dividend rates, which our list expected to rise too, stay the same. |
-| **Who it affects** | Landlords and others with property income in England, Wales and Northern Ireland. |
+| **Who it affects** | Landlords and others with property income in England, Wales and Northern Ireland, and residential landlords in Scotland, who can get more relief on eligible finance costs. |
 | **How we model it** | The three rates rise to 24%, 44% and 49% from 2027-28. Finance cost relief follows the property basic rate to 24%, for Scottish landlords too. We hold incomes fixed, with no behavioural response. |
 | **Read more** | [Autumn Budget 2026: higher tax on property income](https://www.policyengine.org/uk/research/uk-autumn-budget-2026-property-income-tax) |
 
@@ -289,8 +289,10 @@ Key figures for 2027-28:
 - The full PTA is £94.
 - A pensioner with the standard Personal Allowance, income taxed at the 20% basic rate and total income up to £13,036 pays no income tax.
 - The PTA falls by £1 for each £3 of income above £13,036 and reaches zero at £13,319.
-- In that withdrawal range, a taxpayer outside Scotland has an effective marginal tax rate of 53.3%, against 20% without the PTA.
+- In that withdrawal range, a taxpayer outside Scotland who claims no means-tested benefits has an effective marginal tax rate of 53.3%, against 20% without the PTA.
 - For a pensioner who claims means-tested benefits, those benefits fall as income tax falls, so net income rises by less than the PTA. A Pension Credit claimant aged 75 or over without Savings Credit can lose up to £180, because leaving Pension Credit ends the free TV licence.
+
+For a single pensioner outside Scotland with only pension income, income tax starts at £13,038, so the 53.3% rate runs from £13,038 to £13,319. The Department for Work and Pensions counts pension income before income tax when it works out Universal Credit, so the explainer's unmarried couple on Universal Credit keeps the full £93 tax saving.
 
 ![Income tax for a single pensioner by total income in 2027-28, with and without the Pension Tax Allowance](charts/pension-tax-allowance-income-tax.svg){.chart}\
 :::
@@ -453,7 +455,7 @@ Official costings, £ million: each measure's total in the OBR's detailed foreca
 
 The numbers give each measure's place on our list of 27 October, the day before the Budget.
 
-## Limitations
+## Limitations as of 28 October 2026
 
 - The dashboard gives no poverty or people-affected figures.
 - Our national figures leave out the savings income tax rise, which the dashboard's household calculator includes.
@@ -468,6 +470,6 @@ The numbers give each measure's place on our list of 27 October, the day before 
 
 - Budget 2026 document: [gov.uk/government/publications/budget-2026-document](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html). Table 6.1 of policy decisions and the policy costings: [supporting documents for Budget 2026](https://www.gov.uk/government/publications/supporting-documents-for-budget-2026). The OBR's [October 2026 Economic and fiscal outlook](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/) and its detailed forecast table 1.1, policy.xlsx (sha256 cdcc2a06), the source of every official figure in the costing tables apart from the Table 6.1 totals we give for context. The triple lock estimates are the Department for Work and Pensions' [State Pension uprating analysis](https://www.gov.uk/government/publications/state-pension-uprating-analysis-2026/state-pension-uprating); other official figures in the text come from the Budget documents, among them Table 6.2 for the Your First Home loans, and the OBR's outlook. Fuel duty's path before the Budget, 3p back on 1 January 2027 and 2p more on 1 March, comes from [SI 2026/164](https://www.legislation.gov.uk/uksi/2026/164) and the amending [SI 2026/555](https://www.legislation.gov.uk/uksi/2026/555/made), and HMRC's [Amended Fuel Duty rates: 2026 to 2027](https://www.gov.uk/government/publications/amended-fuel-duty-rates-for-2026-to-2027/amended-fuel-duty-rates-2026-to-2027). Pension Tax Allowance: the Treasury's [explainer](https://www.gov.uk/government/publications/pension-tax-allowance-explainer/pension-tax-allowance-explainer).
 - PolicyEngine estimates: revision 17 of the Autumn Budget dashboard ([its publication manifest](https://www.policyengine.org/uk/autumn-budget-2026/data/manifest.json)), on the policyengine Python package 6.11.1 with PolicyEngine UK 2.151.0 and Microcosm UK 2024-25 data (release a6299504), which we calibrated before the Budget and grow with the OBR's October 2026 forecast. The combined figure is one simulation of the seven measures together. Other PolicyEngine figures in the text quote the dashboard's notes and our posts.
-- The explainer pages quote each post's key points from policyengine.org (policyengine-app-v2 at 85571f7a3) and include one of its charts, using the post's own chart data.
+- The explainer pages quote each post's key points from policyengine.org (policyengine-app-v2 at 85571f7a3, and at ef143ad92, of 29 October, for the Pension Tax Allowance) and include one of its charts, using the post's own chart data.
 - The reasons each estimate differs from the official costing come from the dashboard's notes on its comparison with the official costings, from the OBR's October 2026 Economic and fiscal outlook and from the Budget documents. The notes compare our figures with Table 6.1's totals and include some estimates from our model that the dashboard doesn't publish.
 - How we model each measure follows the dashboard's description of it, plus four details the description leaves out: households buy the same fuel, carers work the same hours, our electricity costing covers the cut's whole period, including the months already in force, and our energy payment figure leaves out the £100 million for councils. Our estimates are static and use survey data; the dashboard withholds any result that rests on fewer than three survey households.
