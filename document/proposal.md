@@ -1,6 +1,6 @@
 ---
 kind: proposal
-status: "v3 (2026-10-29): with a cover, for webinar registrants"
+status: "v4 (2026-12): the 29 October edition with an as-of line, for webinar registrants"
 title: "Autumn Budget 2026: the policies explained"
 pe-doc:
   source_notes: true
@@ -15,7 +15,7 @@ pe-doc:
 
 **What each measure does, what it costs, and how our estimates compare**
 
-A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026
+A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026, corrected December 2026
 
 ::: {.cover-links}
 [Explore every measure in our Budget dashboard]{.label}\
@@ -28,7 +28,7 @@ A PolicyEngine briefing on the Budget of 28 October 2026 · 29 October 2026
 [Funded by the Nuffield Foundation]{.funder}
 :::
 
-Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC).
+Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget-2026](https://www.policyengine.org/uk/autumn-budget-2026), as it stood at revision 17 (2026-10-28 19:24 UTC). Figures as of 28 October 2026: our dashboard's from the policyengine Python package 6.11.1 (PolicyEngine UK 2.151.0, Microcosm UK data release a6299504), and our triple lock figures from our post that day, on policyengine 6.2.6 (PolicyEngine UK 2.125.1, Enhanced FRS 2024-25 from policyengine-uk-data 1.58.0).
 
 ## At a glance
 
@@ -43,7 +43,7 @@ Our figures come from our Budget dashboard at [policyengine.org/uk/autumn-budget
 | Property income tax | Rates up 2 points from April 2027 | In the dashboard |
 | Savings income tax | Rates up 2 points from April 2027 | No national estimate |
 | Trading allowance | Raised it from £1,000 to £3,000 from April 2027, not on our list | In the dashboard |
-| Triple lock | Changed it from April 2030 | Separate post, pre-Budget scenarios |
+| Triple lock | Plans to change it from April 2030 | Separate post, pre-Budget scenarios |
 | National Living Wage | £13.21 an hour from 1 April 2027 | Not in our model |
 | Bank surcharge | 3% to 6% for 15 months, not 8% | Not in our model |
 | Seven smaller measures | Student loans, Universal Credit, mileage and more | Not in our model |
@@ -59,7 +59,7 @@ The day before the Budget, we listed the 20 measures we thought it most likely t
 - **What changes**, and when, from the Budget documents.
 - **Who it affects**, using the government's own reach figures where it gives them.
 - **The official costing**: the government's costing, which the Office for Budget Responsibility (OBR) certifies, from the OBR's [detailed forecast table 1.1](https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/). For a measure in our dashboard we compare with the line or lines of that table that match what we model, and give the total in the Treasury's Table 6.1, which rounds to the nearest £5 million and includes the measure's other lines, for context only. Fuel duty is the exception: its official figure is the government's estimate, which the OBR used but could not certify. For other measures we give the OBR's total for the measure. In every table a negative number is a cost to the public finances and a positive number raises money, in £ million.
-- **Our estimate**, only where the dashboard publishes one, with the reasons it differs from the official costing.
+- **Our estimate**: from our dashboard for the seven measures we cost, with the reasons it differs from the official costing, and two scenarios from our separate post for the triple lock.
 - **How we model it**, if we do.
 
 After the cards for the measures in our dashboard, a page for each of our six explainers gives its key points and one of its charts.
@@ -176,7 +176,7 @@ Table 6.1's total also includes the measure's other lines in the OBR's table: PS
 
 Table 6.1's total also includes the measure's other line in the OBR's table: Scottish BGA (current).
 
-[Why ours differs]{.why} The measure's total in the OBR's table is £38 million in 2030-31 and £79 million in 2031-32, before the Treasury rounds it to the nearest £5 million. It includes £5 million and £10 million of extra block grant for Scotland, which runs its own carer benefit, and has no line for income tax. Its Carer's Allowance and Universal Credit spending, the Welfare inside cap line, is £33 million and £69 million. Ours, £24 million and £48 million, is net of the income tax on the higher allowance (£15 million and £32 million); before that tax, ours is about £39 million and £79 million, a sixth more than the official Welfare inside cap line.
+[Why ours differs]{.why} The measure's total in the OBR's table is £38 million in 2030-31 and £79 million in 2031-32, before the Treasury rounds it to the nearest £5 million. It includes £5 million and £10 million of extra block grant for Scotland, which runs its own carer benefit, and has no line for income tax. Its Carer's Allowance and Universal Credit spending, the Welfare inside cap line, is £33 million and £69 million. Ours, £24 million and £48 million, is net of the income tax on the higher allowance (£15 million and £32 million); before that tax, ours is about £39 million and £79 million, about a sixth more than the official Welfare inside cap line.
 :::
 
 ::: {.card}
